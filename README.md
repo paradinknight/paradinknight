@@ -2,7 +2,7 @@
 ---
 ⠀⠀
 ⠀⠀
-<img src="https://64.media.tumblr.com/e91ab5bc863adf14560242f5a80241a3/c4a346f855503df2-8b/s1280x1920/593731ebcc3dc24c3b26dff6e1c726f521165ebf.gifv" width="350" height="200"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=700&letterSpacing=1&duration=2000&pause=1199&color=2455D6&width=435&lines=%E2%A0%80%E2%A0%80+Dr.%2C+Dr.+Feel+Good;%E2%A0%80%E2%A0%80+Come+make+me+feel+real+good;%E2%A0%80%E2%A0%80+Strap+me+down+into+my+chair;%E2%A0%80%E2%A0%80+I've+been+feeling+real+bad" alt="Typing SVG" /></a>
+<img src="https://64.media.tumblr.com/e91ab5bc863adf14560242f5a80241a3/c4a346f855503df2-8b/s1280x1920/593731ebcc3dc24c3b26dff6e1c726f521165ebf.gifv" width="350"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=700&letterSpacing=1&duration=2000&pause=1199&color=2455D6&width=435&lines=%E2%A0%80%E2%A0%80+Dr.%2C+Dr.+Feel+Good;%E2%A0%80%E2%A0%80+Come+make+me+feel+real+good;%E2%A0%80%E2%A0%80+Strap+me+down+into+my+chair;%E2%A0%80%E2%A0%80+I've+been+feeling+real+bad" alt="Typing SVG" /></a>
 
 ![hunters](https://img.shields.io/badge/hunters-00635-102D59?style=flat) ![the doctor](https://img.shields.io/badge/the%20doctor%20%E2%9C%9A-2455D6?style=flat) ![paradinknight](https://img.shields.io/badge/paradinknight-403%2C000-1945A3?style=flat)
 
