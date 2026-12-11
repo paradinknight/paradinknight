@@ -2,7 +2,7 @@
 ---
 
 <p align="right">
-  <span style="color:#123A78;">✦ — Medical Record !</span>
+  $${\color{#4169e1}✦ — Medical Record !</span>}$$
 </p>
 
 <img src="https://64.media.tumblr.com/e91ab5bc863adf14560242f5a80241a3/c4a346f855503df2-8b/s1280x1920/593731ebcc3dc24c3b26dff6e1c726f521165ebf.gifv" width="360"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=700&letterSpacing=1&duration=2000&pause=1199&color=2455D6&center=true&width=435&lines=Dr.%2C+Dr.+Feel+Good;Come+make+me+feel+real+good;Strap+me+down+into+my+chair;I've+been+feeling+real+bad" alt="Typing SVG" /></a>
