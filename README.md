@@ -12,6 +12,9 @@
 ---
 ---
 
+<p align="center">
+all in wip and testing chat uwu
+
 <details>
   <summary><b>dni</b></summary>
   peakaboo 
