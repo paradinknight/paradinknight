@@ -17,7 +17,9 @@ all in wip and testing chat uwu
 
 <details>
   <summary><b>dni</b></summary>
-  basic dni criteria , ai enablers/users , 
+  basic dni criteria , ai enablers/users , entitled and insufferable people , ERP roleplayers 
+  pro/dark shippers and urmom or urdad jokes
+  talking shit/making me uncomfortable
 </details>
 <details>
   <details>
