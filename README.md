@@ -1,1 +1,1 @@
-![hunters](https://img.shields.io/badge/hunters-00635-102D59?style=flat) ![the doctor](https://img.shields.io/badge/the%20doctor%20%E2%9C%9A-2455D6?style=flat)
+![hunters](https://img.shields.io/badge/hunters-00635-102D59?style=flat) ![the doctor](https://img.shields.io/badge/the%20doctor%20%E2%9C%9A-2455D6?style=flat) ![paradinknight](https://img.shields.io/badge/paradinknight-403%2C000-1945A3?style=flat)
