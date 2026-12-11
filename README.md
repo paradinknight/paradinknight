@@ -17,14 +17,12 @@ all in wip and testing chat uwu
 
 <details>
   <summary><b>dni</b></summary>
-  basic dni criteria , ai enablers/users , entitled and insufferable people , ERP roleplayers 
-  pro/dark shippers and urmom or urdad jokes
-  talking shit/making me uncomfortable
+  basic dni criteria , ai enablers/users , entitled and insufferable people, ERP roleplayers , pro/dark shippers and urmom or urdad jokes. talking shit/making me uncomfortable
 </details>
+
 <details>
   <summary><b>byi</b></summary>
-  20+ or -13 i may be able to still int w you but i prefer myself to surround ppl with my age, sorry in advance ! 
-  pls refrain me from shipping , only ship me with my husband
+  20+ or -13 i may be able to still int w you but i prefer myself to surround ppl with my age, sorry in advance ! pls refrain me from shipping , only ship me with my husband
   heavy suggestive/nsfw is a no for me!
   tonetags are needed around me , i am shy so pls int first when stated !
 </details>
