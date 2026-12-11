@@ -11,3 +11,12 @@
 
 ---
 ---
+
+<details>
+  <summary><b>dni</b></summary>
+  peakaboo 
+</details>
+<details>
+<summary><b>nominations</b></summary>
+assuming
+</details>
