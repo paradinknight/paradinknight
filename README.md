@@ -17,9 +17,13 @@ all in wip and testing chat uwu
 
 <details>
   <summary><b>dni</b></summary>
-  peakaboo 
+  basic dni criteria , ai enablers/users , 
 </details>
 <details>
+  <details>
+  <summary><b>byi</b></summary>
+  peakaboo 
+</details>
 <summary><b>nominations</b></summary>
 assuming
 </details>
