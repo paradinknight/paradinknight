@@ -23,3 +23,9 @@ all in wip and testing chat uwu
   heavy suggestive/nsfw is a no for me!
   tonetags are needed around me , i am shy so pls int first when stated !
 </details>
+
+<details>
+  <summary><b>fandoms/interests</b></summary>
+ fairytail , hunterxhunter , spyxfamily , jjk , haikyuu , diabolik lovers , sk8 the infinity , sasaki to miyano , black clover , aot , mha , onepiece , demon slayer , solo levelling
+  aphmau : mystreet / mcd , funneh , dreamsmp , unstablesmp (although i did watched a couple of vids, pls dont call me larper /silly)
+</details>
