@@ -1,3 +1,6 @@
+### currently practicing my shading skills (after not playing for for idk 2years??) pls req any character/oc in my whisps ! just for funsies (´・ω・`)
+
+
 ---
 ---
 
